@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Parcel box outline filled in warm lavender-white -->
+    <path
+        android:fillColor="#F4EDFF"
+        android:pathData="M54,28L76,39.5V67.5L54,79L32,67.5V39.5L54,28Z" />
+    <!-- Top facet highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28L76,39.5L54,51L32,39.5L54,28Z" />
+    <!-- Left facet subtle shade -->
+    <path
+        android:fillColor="#DFD0FF"
+        android:pathData="M32,39.5L54,51V79L32,67.5V39.5Z" />
+    <!-- Bold install arrow -->
+    <path
+        android:fillColor="#4F378B"
+        android:pathData="M54,44C55.66,44 57,45.34 57,47V59.17L61.59,54.59C62.76,53.41 64.66,53.41 65.83,54.59C67,55.76 67,57.66 65.83,58.83L56.12,68.54C54.95,69.71 53.05,69.71 51.88,68.54L42.17,58.83C41,57.66 41,55.76 42.17,54.59C43.34,53.41 45.24,53.41 46.41,54.59L51,59.17V47C51,45.34 52.34,44 54,44Z" />
+</vector>
